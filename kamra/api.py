@@ -9944,6 +9944,9 @@ def get_quote(property: str, room_type: str, check_in_date: str,
 			frappe.throw(_("agreed_rate must be a valid positive number."))
 		if agreed_val < 0:
 			frappe.throw(_("agreed_rate cannot be negative."))
+	# both would change the calculated price returned beside the agreed one
+	if day_use_price is not None and ((agreed_val or 0) > 0 or override_pkg_flag):
+		frappe.throw(_("An agreed day-use price cannot be combined with an agreed nightly rate or a holiday package override."))
 	if (agreed_val is not None and agreed_val > 0) or override_pkg_flag:
 		if not _can_set_rate():
 			frappe.throw(

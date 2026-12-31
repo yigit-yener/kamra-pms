@@ -143,3 +143,4 @@ The agreed price must be a number greater than zero.,Anlaşılan fiyat sıfırda
 The agreed price is above the highest price Kamra accepts.,"Anlaşılan fiyat, Kamra'nın kabul ettiği en yüksek fiyatın üzerinde."
 An agreed price applies to a day-use stay only.,Anlaşılan fiyat yalnızca günlük kullanım konaklamasına uygulanır.
 The voucher gives no discount while an agreed price applies.,Anlaşılan fiyat geçerliyken kupon indirim sağlamaz.
+An agreed day-use price cannot be combined with an agreed nightly rate or a holiday package override.,"Anlaşılan günlük kullanım fiyatı, anlaşılan gecelik fiyatla veya tatil paketinin geçersiz kılınmasıyla birlikte kullanılamaz."

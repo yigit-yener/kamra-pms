@@ -2408,3 +2408,4 @@ The agreed price must be a number greater than zero.,Der vereinbarte Preis muss 
 The agreed price is above the highest price Kamra accepts.,"Der vereinbarte Preis liegt über dem höchsten Preis, den Kamra akzeptiert."
 An agreed price applies to a day-use stay only.,Ein vereinbarter Preis gilt nur für eine Tagesnutzung.
 The voucher gives no discount while an agreed price applies.,"Der Gutschein gewährt keinen Rabatt, solange ein vereinbarter Preis gilt."
+An agreed day-use price cannot be combined with an agreed nightly rate or a holiday package override.,Ein vereinbarter Tagesnutzungspreis kann nicht mit einer vereinbarten Übernachtungsrate oder dem Übergehen eines Ferienpakets kombiniert werden.

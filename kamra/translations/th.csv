@@ -129,3 +129,4 @@ The agreed price must be a number greater than zero.,ราคาที่ตก
 The agreed price is above the highest price Kamra accepts.,ราคาที่ตกลงสูงกว่าราคาสูงสุดที่ Kamra ยอมรับ
 An agreed price applies to a day-use stay only.,ราคาที่ตกลงใช้ได้กับการเข้าพักระหว่างวันเท่านั้น
 The voucher gives no discount while an agreed price applies.,คูปองไม่ให้ส่วนลดขณะที่ใช้ราคาที่ตกลงกัน
+An agreed day-use price cannot be combined with an agreed nightly rate or a holiday package override.,ไม่สามารถใช้ราคาใช้ห้องระหว่างวันที่ตกลงกันร่วมกับราคาต่อคืนที่ตกลงกันหรือการข้ามแพ็กเกจวันหยุด

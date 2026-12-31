@@ -129,3 +129,4 @@ The agreed price must be a number greater than zero.,ລາຄາທີ່ຕົ
 The agreed price is above the highest price Kamra accepts.,ລາຄາທີ່ຕົກລົງສູງກວ່າລາຄາສູງສຸດທີ່ Kamra ຮັບ.
 An agreed price applies to a day-use stay only.,ລາຄາທີ່ຕົກລົງໃຊ້ໄດ້ກັບການພັກກາງເວັນເທົ່ານັ້ນ.
 The voucher gives no discount while an agreed price applies.,ຄູປອງບໍ່ໃຫ້ສ່ວນຫຼຸດໃນຂະນະທີ່ໃຊ້ລາຄາທີ່ຕົກລົງ.
+An agreed day-use price cannot be combined with an agreed nightly rate or a holiday package override.,ບໍ່ສາມາດໃຊ້ລາຄາພັກກາງເວັນແບບຕົກລົງ ຮ່ວມກັບລາຄາຕໍ່ຄືນແບບຕົກລົງ ຫຼື ການຂ້າມແພັກເກດວັນພັກໄດ້.

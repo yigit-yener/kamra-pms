@@ -362,3 +362,4 @@ The agreed price must be a number greater than zero.,يجب أن يكون الس
 The agreed price is above the highest price Kamra accepts.,السعر المتفق عليه أعلى من أعلى سعر يقبله Kamra.
 An agreed price applies to a day-use stay only.,ينطبق السعر المتفق عليه على إقامة الاستخدام النهاري فقط.
 The voucher gives no discount while an agreed price applies.,لا تمنح القسيمة أي خصم ما دام السعر المتفق عليه ساريًا.
+An agreed day-use price cannot be combined with an agreed nightly rate or a holiday package override.,لا يمكن الجمع بين سعر الاستخدام النهاري المتفق عليه وسعر ليلي متفق عليه أو تجاوز باقة العطلات.

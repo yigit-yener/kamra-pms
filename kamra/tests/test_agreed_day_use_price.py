@@ -153,6 +153,14 @@ class TestAgreedDayUsePrice(AuditTestCase):
 					                       q["room_total"] * gst / 100, places=4)
 					self.assertNotIn("day_use_billing", q)
 
+	def test_an_agreed_rate_or_package_override_is_refused_with_a_price(self):
+		for extra in ({"agreed_rate": 500}, {"override_package": 1}):
+			with self.subTest(**extra):
+				with self.assertRaisesRegex(frappe.ValidationError, "cannot be combined"):
+					self.quote(day_use_price=80, **extra)
+				# without an agreed day-use price the override works as before
+				self.assertTrue(self.quote(**extra)["amount_after_tax"])
+
 	def test_overnight_dates_are_refused(self):
 		with self.assertRaisesRegex(frappe.ValidationError, "day-use stay only"):
 			self.quote(check_out_date=d(1), day_use_price=80)
