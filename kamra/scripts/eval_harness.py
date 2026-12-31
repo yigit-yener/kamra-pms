@@ -6566,6 +6566,34 @@ def t177():
 			pass  # expected refusal
 
 
+@check("day use: an agreed price is quoted only where the property switched it on")
+def t_agreed_day_use_price_quote():
+	from kamra import api
+	from kamra.settings import clear_cache, write_kv
+	d = "2035-03-16"
+	before = api.get_quote(P, RT, d, d)
+	try:
+		write_kv(P, "agreed_day_use_price", 0)
+		clear_cache(P)
+		try:
+			api.get_quote(P, RT, d, d, day_use_price=80)
+			raise AssertionError("agreed price accepted with the setting off")
+		except frappe.ValidationError:
+			pass  # expected refusal
+		write_kv(P, "agreed_day_use_price", 1)
+		clear_cache(P)
+		q = api.get_quote(P, RT, d, d, day_use_price=80)
+		assert q["day_use_price"] == 80 and q["day_use_calculated_price"] > 0, q
+		gst = q["nightly"][0]["gst_rate"]
+		shown = q["room_total"] * (1 + gst / 100) if q["line_items"][0]["is_tax_inclusive"] \
+			else q["room_total"]
+		assert abs(shown - 80) < 0.01, (shown, q["room_total"])
+		assert api.get_quote(P, RT, d, d)["amount_after_tax"] == before["amount_after_tax"]
+	finally:
+		write_kv(P, "agreed_day_use_price", 0)
+		clear_cache(P)
+
+
 @check("day use: hourly rate plan quotes by hours, not one full night (#497)")
 def t177b():
 	from kamra.pricing import quote
@@ -15717,7 +15745,7 @@ def execute():
 		           t394,
 		           t103, t104, t110, t111, t112, t113, t114, t115, t120, t121, t140, t141,
 		           t142, t143, t150, t151, t152, t153, t170, t171, t172, t173, t174, t176, t393,
-		           t177, t178, t179, t160, t161, t162, t163, t164, t165, t166, t167, t130,
+		           t177, t_agreed_day_use_price_quote, t178, t179, t160, t161, t162, t163, t164, t165, t166, t167, t130,
 		           t131, t132, t133, t134, t135, t136, t137, t138, t139, t180, t181, t182,
 		           t183, t184, t185, t186, t190, t191, t192, t193, t194,
 		           t200, t201, t202, t203, t204, t391,

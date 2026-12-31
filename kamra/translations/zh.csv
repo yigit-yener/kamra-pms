@@ -2192,3 +2192,10 @@ We miss you at {0},{0}想念您
 "It has been a while since your last visit to {0}. You are one of our returning guests, and we would love to welcome you back soon.",距离您上次到访{0}已有一段时间。您是我们的老顾客，期待很快再次欢迎您。
 "Hello {0},",{0}，您好：
 You get this because you agreed to hear from {0}. Reply to this email to stop.,您收到此消息是因为您同意接收{0}的信息。回复此邮件即可退订。
+Agreed day-use prices are not switched on for this property.,本物业未开启日间房协定价格。
+You need the right to set room prices to agree a day-use price.,您需要设定房价的权限才能协定日间房价格。
+The agreed price must be a number greater than zero.,协定价格必须是大于零的数字。
+The agreed price is above the highest price Kamra accepts.,协定价格超过了 Kamra 接受的最高价格。
+An agreed price applies to a day-use stay only.,协定价格仅适用于日间房入住。
+The voucher gives no discount while an agreed price applies.,使用协定价格期间，优惠券不提供折扣。
+An agreed day-use price cannot be combined with an agreed nightly rate or a holiday package override.,日间房协定价格不能与协定的每晚房价或节假日套餐覆盖同时使用。

@@ -123,3 +123,10 @@ Room {0} is not in this hotel.,ຫ້ອງ {0} ບໍ່ຢູ່ໃນໂຮ�
 A ticket can only be linked to one in the same hotel.,ປີ້ເຊື່ອມໄດ້ສະເພາະກັບປີ້ໃນໂຮງແຮມດຽວກັນ.
 This hotel does not sell day-use stays. Book at least one night.,ໂຮງແຮມນີ້ບໍ່ຂາຍການພັກແບບລາຍວັນ. ຈອງຢ່າງໜ້ອຍໜຶ່ງຄືນ.
 Menu prices cannot include tax or the levy while this property's e-invoicing is on: the e-invoice adds the tax on top of each line.,ລາຄາເມນູລວມພາສີ ຫຼື ຄ່າທຳນຽມບໍ່ໄດ້ ໃນຂະນະທີ່ໃບແຈ້ງໜີ້ເອເລັກໂຕຣນິກຂອງທີ່ພັກນີ້ເປີດຢູ່: ໃບແຈ້ງໜີ້ເອເລັກໂຕຣນິກຈະບວກພາສີເທິງແຕ່ລະລາຍການ.
+Agreed day-use prices are not switched on for this property.,ທີ່ພັກນີ້ຍັງບໍ່ໄດ້ເປີດໃຊ້ລາຄາພັກກາງເວັນແບບຕົກລົງ.
+You need the right to set room prices to agree a day-use price.,ທ່ານຕ້ອງມີສິດກຳນົດລາຄາຫ້ອງ ຈຶ່ງຈະຕົກລົງລາຄາພັກກາງເວັນໄດ້.
+The agreed price must be a number greater than zero.,ລາຄາທີ່ຕົກລົງຕ້ອງເປັນຕົວເລກທີ່ຫຼາຍກວ່າສູນ.
+The agreed price is above the highest price Kamra accepts.,ລາຄາທີ່ຕົກລົງສູງກວ່າລາຄາສູງສຸດທີ່ Kamra ຮັບ.
+An agreed price applies to a day-use stay only.,ລາຄາທີ່ຕົກລົງໃຊ້ໄດ້ກັບການພັກກາງເວັນເທົ່ານັ້ນ.
+The voucher gives no discount while an agreed price applies.,ຄູປອງບໍ່ໃຫ້ສ່ວນຫຼຸດໃນຂະນະທີ່ໃຊ້ລາຄາທີ່ຕົກລົງ.
+An agreed day-use price cannot be combined with an agreed nightly rate or a holiday package override.,ບໍ່ສາມາດໃຊ້ລາຄາພັກກາງເວັນແບບຕົກລົງ ຮ່ວມກັບລາຄາຕໍ່ຄືນແບບຕົກລົງ ຫຼື ການຂ້າມແພັກເກດວັນພັກໄດ້.

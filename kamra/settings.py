@@ -143,6 +143,9 @@ MODULES: tuple[Module, ...] = (
 				S("offer_day_use", "Sell day-use (hourly) stays", "check", 1,
 				  hint="Off: the booking screen has no Day use option and every booking is overnight. "
 				       "Day-use stays already booked are kept."),
+				S("agreed_day_use_price", "Agree day-use prices", "check", 0,
+				  hint="Off: day-use stays are priced as usual. On: staff who may set room prices can enter "
+				       "an agreed price for the time slot. Meals, fees and tax are added to it."),
 				S("day_use_overstay", "Day-use overstay", "select", "Next hour",
 				  options=("Next hour", "Next block", "Full day"),
 				  hint="When a day-use guest stays past the planned checkout time: bill the next hour, "

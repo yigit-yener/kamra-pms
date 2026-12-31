@@ -138,3 +138,10 @@ We miss you at {0},{0} में हमें आपकी याद आती �
 "It has been a while since your last visit to {0}. You are one of our returning guests, and we would love to welcome you back soon.","{0} में आपकी पिछली यात्रा को कुछ समय हो गया है। आप हमारे नियमित मेहमानों में से हैं, और हम जल्द ही फिर से आपका स्वागत करना चाहेंगे।"
 "Hello {0},","नमस्ते {0},"
 You get this because you agreed to hear from {0}. Reply to this email to stop.,आपको यह संदेश इसलिए मिला क्योंकि आपने {0} से संदेश पाने की सहमति दी थी। बंद करने के लिए इस ईमेल का जवाब दें।
+Agreed day-use prices are not switched on for this property.,इस प्रॉपर्टी के लिए तय डे-यूज़ कीमत चालू नहीं है।
+You need the right to set room prices to agree a day-use price.,डे-यूज़ कीमत तय करने के लिए आपको कमरे की कीमत निर्धारित करने का अधिकार चाहिए।
+The agreed price must be a number greater than zero.,तय कीमत शून्य से बड़ी संख्या होनी चाहिए।
+The agreed price is above the highest price Kamra accepts.,तय कीमत Kamra द्वारा स्वीकार की जाने वाली सबसे बड़ी कीमत से अधिक है।
+An agreed price applies to a day-use stay only.,तय कीमत केवल डे-यूज़ ठहराव पर लागू होती है।
+The voucher gives no discount while an agreed price applies.,तय कीमत लागू रहने तक वाउचर पर कोई छूट नहीं मिलती।
+An agreed day-use price cannot be combined with an agreed nightly rate or a holiday package override.,तय डे-यूज़ कीमत को तय रात्रि दर या हॉलिडे पैकेज ओवरराइड के साथ नहीं जोड़ा जा सकता।

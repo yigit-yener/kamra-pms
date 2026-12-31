@@ -173,3 +173,10 @@ We miss you at {0},Sentimos sua falta no {0}
 "It has been a while since your last visit to {0}. You are one of our returning guests, and we would love to welcome you back soon.","Já faz algum tempo desde sua última visita ao {0}. Você é um dos nossos hóspedes que sempre voltam, e adoraríamos recebê-lo em breve."
 "Hello {0},","Olá, {0},"
 You get this because you agreed to hear from {0}. Reply to this email to stop.,Você recebe esta mensagem porque aceitou receber notícias do {0}. Responda a este e-mail para parar.
+Agreed day-use prices are not switched on for this property.,Os preços combinados de day use não estão ativados nesta propriedade.
+You need the right to set room prices to agree a day-use price.,Você precisa de permissão para definir preços de quartos para combinar um preço de day use.
+The agreed price must be a number greater than zero.,O preço combinado deve ser um número maior que zero.
+The agreed price is above the highest price Kamra accepts.,O preço combinado está acima do maior preço que o Kamra aceita.
+An agreed price applies to a day-use stay only.,Um preço combinado só se aplica a uma estadia de day use.
+The voucher gives no discount while an agreed price applies.,O voucher não dá desconto enquanto um preço combinado estiver em vigor.
+An agreed day-use price cannot be combined with an agreed nightly rate or a holiday package override.,Um preço combinado de day use não pode ser usado junto com uma diária combinada ou com a substituição de um pacote de feriado.

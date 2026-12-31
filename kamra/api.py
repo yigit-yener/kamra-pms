@@ -9903,7 +9903,8 @@ def get_quote(property: str, room_type: str, check_in_date: str,
               check_out_time: str | None = None,
               night_prices=None, levy_exempt: int = 0,
               agreed_rate: float | None = None,
-              override_package: int | bool = 0):
+              override_package: int | bool = 0,
+              day_use_price=None):
 	"""Price a stay. With a company and no rate plan, the company's
 	negotiated plan applies - the same plan create_booking stores.
 	check_in_time / check_out_time price an hourly or block day-use plan.
@@ -9912,10 +9913,18 @@ def get_quote(property: str, room_type: str, check_in_date: str,
 	prices those nights at the typed figure - tax included when the
 	property's rates include tax - and the rest at the rate card. A voucher,
 	rate plan, long-stay discount or holiday package with typed nights is
-	refused."""
+	refused.
+
+	day_use_price (someone who may set room prices, where the property allows
+	it) quotes a day-use stay at that agreed price for its time slot, with the
+	calculated price returned as day_use_calculated_price. Nothing is saved."""
 	from kamra.booking_refs import (resolve_meal_plan, resolve_rate_plan,
 	                                resolve_room_type)
 	from kamra.pricing import quote
+
+	if day_use_price is not None:
+		from kamra.day_use import assert_may_agree_price
+		assert_may_agree_price(property)
 
 	# agents name things the way staff do ("Deluxe", "breakfast"); resolve
 	# to IDs at this property or refuse with the valid options
@@ -9935,6 +9944,9 @@ def get_quote(property: str, room_type: str, check_in_date: str,
 			frappe.throw(_("agreed_rate must be a valid positive number."))
 		if agreed_val < 0:
 			frappe.throw(_("agreed_rate cannot be negative."))
+	# both would change the calculated price returned beside the agreed one
+	if day_use_price is not None and ((agreed_val or 0) > 0 or override_pkg_flag):
+		frappe.throw(_("An agreed day-use price cannot be combined with an agreed nightly rate or a holiday package override."))
 	if (agreed_val is not None and agreed_val > 0) or override_pkg_flag:
 		if not _can_set_rate():
 			frappe.throw(
@@ -9955,7 +9967,8 @@ def get_quote(property: str, room_type: str, check_in_date: str,
 	          night_prices=[{"date": d, "price": str(p)} for d, p in typed.items()],
 	          levy_exempt=bool(int(levy_exempt or 0)),
 	          agreed_rate=agreed_val if (agreed_val and agreed_val > 0) else None,
-	          override_package=override_pkg_flag, extra_on_top=bool(get_setting(property, "extra_guests_on_top")))
+	          override_package=override_pkg_flag, extra_on_top=bool(get_setting(property, "extra_guests_on_top")),
+	          day_use_price=day_use_price)
 	if isinstance(q, dict):
 		q["cancellation"] = cancellation_outlook(
 			property, room_type, check_in_date, check_out_date)

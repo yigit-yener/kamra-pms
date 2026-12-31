@@ -8088,5 +8088,7 @@
   "Two-step verification is done by your provider, not by Kamra.": "İki adımlı doğrulamayı Kamra değil, sağlayıcınız yapar.",
   "zh-CN   7363/7517   98.0%  missing   154  extra 604": "zh-CN   7363/7517   98.0%  missing   154  extra 604",
   "s": "​",
-  "The ": "Yapılan "
+  "The ": "Yapılan ",
+  "Agree day-use prices": "Günlük kullanım fiyatı üzerinde anlaşma",
+  "Off: day-use stays are priced as usual. On: staff who may set room prices can enter an agreed price for the time slot. Meals, fees and tax are added to it.": "Kapalı: günlük kullanım konaklamaları her zamanki gibi fiyatlandırılır. Açık: oda fiyatı belirleme yetkisi olan personel, zaman dilimi için anlaşılan bir fiyat girebilir. Yemekler, ücretler ve vergi buna eklenir."
 }

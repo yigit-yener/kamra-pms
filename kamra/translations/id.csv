@@ -2888,3 +2888,10 @@ Row {0}: a group can't give the role {1}. Choose one of: {2}.,Baris {0}: grup ti
 You are in too many groups for your sign-in provider to send them. Ask your administrator to use app roles instead.,Anda berada di terlalu banyak grup sehingga penyedia masuk tidak bisa mengirimnya. Minta administrator memakai app roles sebagai gantinya.
 "Your sign-in provider did not send any groups for you, so Kamra cannot tell what you may do. Ask your administrator.","Penyedia masuk Anda tidak mengirim grup apa pun untuk Anda, sehingga Kamra tidak tahu apa yang boleh Anda lakukan. Hubungi administrator Anda."
 None of your groups give access to Kamra. Ask your administrator.,Tidak ada grup Anda yang memberi akses ke Kamra. Hubungi administrator Anda.
+Agreed day-use prices are not switched on for this property.,Harga day use yang disepakati belum diaktifkan untuk properti ini.
+You need the right to set room prices to agree a day-use price.,Anda memerlukan hak menetapkan harga kamar untuk menyepakati harga day use.
+The agreed price must be a number greater than zero.,Harga yang disepakati harus berupa angka lebih besar dari nol.
+The agreed price is above the highest price Kamra accepts.,Harga yang disepakati melebihi harga tertinggi yang diterima Kamra.
+An agreed price applies to a day-use stay only.,Harga yang disepakati hanya berlaku untuk menginap day use.
+The voucher gives no discount while an agreed price applies.,Voucher tidak memberi diskon selama harga yang disepakati berlaku.
+An agreed day-use price cannot be combined with an agreed nightly rate or a holiday package override.,Harga day use yang disepakati tidak dapat digabungkan dengan tarif per malam yang disepakati atau pengabaian paket liburan.

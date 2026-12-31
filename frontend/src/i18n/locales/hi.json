@@ -7981,5 +7981,7 @@
   "{entered} of {total} guests entered": "{total} में से {entered} मेहमान भरे गए",
   "Add everyone else in your room. Each person needs their name, gender, date of birth, nationality and address.": "कमरे में ठहरने वाले बाकी सभी लोगों को जोड़ें। हर व्यक्ति का नाम, लिंग, जन्म तिथि, राष्ट्रीयता और पता चाहिए।",
   "Still needed: {fields}": "अभी चाहिए: {fields}",
-  "New total {to}, was {from}": "नया टोटल {to}, पहले {from}"
+  "New total {to}, was {from}": "नया टोटल {to}, पहले {from}",
+  "Agree day-use prices": "डे-यूज़ की कीमत तय करने दें",
+  "Off: day-use stays are priced as usual. On: staff who may set room prices can enter an agreed price for the time slot. Meals, fees and tax are added to it.": "बंद: डे-यूज़ ठहराव की कीमत पहले की तरह लगती है। चालू: कमरे की कीमत तय करने का अधिकार रखने वाले कर्मचारी समय-स्लॉट के लिए तय कीमत दर्ज कर सकते हैं। भोजन, शुल्क और कर उसमें जोड़े जाते हैं।"
 }

@@ -138,3 +138,10 @@ We miss you at {0},{0} இல் உங்களை நினைக்கிற�
 "It has been a while since your last visit to {0}. You are one of our returning guests, and we would love to welcome you back soon.","{0} க்கு உங்கள் கடைசி வருகையிலிருந்து சில காலம் ஆகிவிட்டது. நீங்கள் எங்கள் மீண்டும் வரும் விருந்தினர்களில் ஒருவர், விரைவில் உங்களை மீண்டும் வரவேற்க விரும்புகிறோம்."
 "Hello {0},","வணக்கம் {0},"
 You get this because you agreed to hear from {0}. Reply to this email to stop.,{0} இடமிருந்து செய்திகள் பெற நீங்கள் ஒப்புக்கொண்டதால் இது உங்களுக்கு வருகிறது. நிறுத்த இந்த மின்னஞ்சலுக்கு பதிலளிக்கவும்.
+Agreed day-use prices are not switched on for this property.,இந்தச் சொத்துக்கு ஒப்புக்கொண்ட பகல் பயன்பாட்டு விலைகள் இயக்கப்படவில்லை.
+You need the right to set room prices to agree a day-use price.,பகல் பயன்பாட்டு விலையை ஒப்புக்கொள்ள அறை விலைகளை நிர்ணயிக்கும் உரிமை உங்களுக்குத் தேவை.
+The agreed price must be a number greater than zero.,ஒப்புக்கொண்ட விலை பூஜ்ஜியத்தை விடப் பெரிய எண்ணாக இருக்க வேண்டும்.
+The agreed price is above the highest price Kamra accepts.,ஒப்புக்கொண்ட விலை Kamra ஏற்கும் அதிகபட்ச விலையை விட அதிகம்.
+An agreed price applies to a day-use stay only.,ஒப்புக்கொண்ட விலை பகல் பயன்பாட்டுத் தங்குதலுக்கு மட்டுமே பொருந்தும்.
+The voucher gives no discount while an agreed price applies.,ஒப்புக்கொண்ட விலை பொருந்தும் வரை வவுச்சர் எந்தத் தள்ளுபடியும் தராது.
+An agreed day-use price cannot be combined with an agreed nightly rate or a holiday package override.,ஒப்புக்கொண்ட பகல் பயன்பாட்டு விலையை ஒப்புக்கொண்ட இரவுக் கட்டணம் அல்லது விடுமுறைத் தொகுப்பு மீறலுடன் சேர்க்க முடியாது.
