@@ -8077,5 +8077,7 @@
   "{entered} of {total} guests entered": "{total} ಅತಿಥಿಗಳಲ್ಲಿ {entered} ನಮೂದಿಸಲಾಗಿದೆ",
   "Add everyone else in your room. Each person needs their name, gender, date of birth, nationality and address.": "ನಿಮ್ಮ ಕೊಠಡಿಯಲ್ಲಿರುವ ಉಳಿದವರನ್ನು ಸೇರಿಸಿ. ಪ್ರತಿಯೊಬ್ಬರಿಗೂ ಹೆಸರು, ಲಿಂಗ, ಹುಟ್ಟಿದ ದಿನಾಂಕ, ರಾಷ್ಟ್ರೀಯತೆ ಮತ್ತು ವಿಳಾಸ ಬೇಕು.",
   "Still needed: {fields}": "ಇನ್ನೂ ಬೇಕು: {fields}",
-  "New total {to}, was {from}": "ಹೊಸ ಒಟ್ಟು {to}, ಹಿಂದೆ {from}"
+  "New total {to}, was {from}": "ಹೊಸ ಒಟ್ಟು {to}, ಹಿಂದೆ {from}",
+  "Agree day-use prices": "ಡೇ-ಯೂಸ್ ಬೆಲೆಗಳನ್ನು ಒಪ್ಪಿಕೊಳ್ಳಿ",
+  "Off: day-use stays are priced as usual. On: staff who may set room prices can enter an agreed price for the time slot. Meals, fees and tax are added to it.": "ಆಫ್: ಡೇ-ಯೂಸ್ ವಾಸ್ತವ್ಯಗಳಿಗೆ ಎಂದಿನಂತೆ ಬೆಲೆ ನಿಗದಿಯಾಗುತ್ತದೆ. ಆನ್: ಕೊಠಡಿ ಬೆಲೆ ನಿಗದಿಪಡಿಸುವ ಹಕ್ಕಿರುವ ಸಿಬ್ಬಂದಿ ಸಮಯದ ಅವಧಿಗೆ ಒಪ್ಪಿದ ಬೆಲೆಯನ್ನು ನಮೂದಿಸಬಹುದು. ಊಟ, ಶುಲ್ಕ ಮತ್ತು ತೆರಿಗೆಯನ್ನು ಅದಕ್ಕೆ ಸೇರಿಸಲಾಗುತ್ತದೆ."
 }

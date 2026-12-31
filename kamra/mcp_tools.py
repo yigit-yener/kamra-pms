@@ -172,7 +172,9 @@ TOOLS: tuple[ToolSpec, ...] = (
 		voucher, GST). Use before every booking. Room type, meal plan and rate
 		plan accept the id, code or exact name; an unknown or ambiguous value
 		is refused with the valid options. For a same-day stay on an hourly or
-		block rate plan, pass check_in_time / check_out_time (HH:MM).""",
+		block rate plan, pass check_in_time / check_out_time (HH:MM). Pass
+		day_use_price only when staff agreed a price for a same-day stay; if
+		the result has a message, tell the staff member.""",
 		{
 			"room_type": ROOM_TYPE_PARAM,
 			"check_in_date": _p("string"),
@@ -185,6 +187,7 @@ TOOLS: tuple[ToolSpec, ...] = (
 			"company": COMPANY_PARAM,
 			"check_in_time": _p("string"),
 			"check_out_time": _p("string"),
+			"day_use_price": _p("number"),
 		},
 		required=("room_type", "check_in_date", "check_out_date"),
 		property=True,

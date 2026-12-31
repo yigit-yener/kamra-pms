@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import math
 from datetime import datetime, timedelta
-from decimal import Decimal
+from decimal import ROUND_HALF_UP, Decimal, InvalidOperation
 
 import frappe
 from frappe.utils import flt, get_datetime, getdate, now_datetime
@@ -26,6 +26,45 @@ OVERSTAY_OPTIONS = (OVERSTAY_NEXT_HOUR, OVERSTAY_NEXT_BLOCK, OVERSTAY_FULL_DAY)
 def overstay_rule(property: str) -> str:
 	rule = get_setting(property, "day_use_overstay") or OVERSTAY_NEXT_HOUR
 	return rule if rule in OVERSTAY_OPTIONS else OVERSTAY_NEXT_HOUR
+
+
+def assert_may_agree_price(property: str) -> None:
+	"""Refuse unless the caller may agree a day-use price at this property:
+	access to it, the property's setting on, day use sold there, and the right
+	to set room prices (Rate Plan "set_rates")."""
+	from kamra.authz import assert_property_access
+	assert_property_access(property)
+	if not get_setting(property, "agreed_day_use_price"):
+		frappe.throw(frappe._("Agreed day-use prices are not switched on for this property."))
+	if not get_setting(property, "offer_day_use"):
+		frappe.throw(frappe._("This hotel does not sell day-use stays. Book at least one night."))
+	if not frappe.has_permission("Rate Plan", "set_rates", ignore_share_permissions=True):
+		frappe.throw(frappe._("You need the right to set room prices to agree a day-use price."),
+		             frappe.PermissionError)
+
+
+def parse_agreed_price(value, property: str) -> Decimal:
+	"""An agreed day-use price as a Decimal in the property's money. It has
+	to be a finite number above zero once rounded, and no larger than the
+	highest typed price. The owner's full-night guardrails do not apply."""
+	from kamra.ledger import calc_digits
+	from kamra.pricing import MAX_NIGHT_PRICE
+
+	refused = frappe._("The agreed price must be a number greater than zero.")
+	if isinstance(value, bool) or not isinstance(value, (int, float, str, Decimal)):
+		frappe.throw(refused)
+	try:
+		price = Decimal(str(value).strip())
+	except InvalidOperation:
+		frappe.throw(refused)
+	if not price.is_finite() or price <= 0:
+		frappe.throw(refused)
+	if price > MAX_NIGHT_PRICE:
+		frappe.throw(frappe._("The agreed price is above the highest price Kamra accepts."))
+	price = price.quantize(Decimal(1).scaleb(-calc_digits(property)), rounding=ROUND_HALF_UP)
+	if price <= 0:
+		frappe.throw(refused)
+	return price
 
 
 def plan_billing(rate_plan: str | None) -> dict | None:

@@ -500,7 +500,10 @@ TOOLS = {
 		 "check_out_date": {"type": "string"}, "adults": {"type": "integer"},
 		 "children": {"type": "integer"}, "meal_plan": MEAL_PLAN_PARAM,
 		 "rate_plan": RATE_PLAN_PARAM,
-		 "voucher_code": {"type": "string"}, **DAY_USE_PARAMS}, True, False),
+		 "voucher_code": {"type": "string"}, **DAY_USE_PARAMS,
+		 "day_use_price": {"type": "number", "description": "Only when staff "
+		  "agreed a price for a same-day stay's time slot. Nothing is saved. If "
+		  "the result has a message, tell the staff member."}}, True, False),
 	"booking_options": (
 		"booking_options",
 		"Room types catalog, meal plans, companies, travel agents, experiences, sell message and policies. Do not use its base_price to quote stays; call `quote` for actual pricing with occupancy and taxes.",

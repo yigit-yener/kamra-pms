@@ -137,3 +137,9 @@ We miss you at {0},Chúng tôi nhớ quý khách tại {0}
 "It has been a while since your last visit to {0}. You are one of our returning guests, and we would love to welcome you back soon.","Đã một thời gian kể từ lần cuối quý khách ghé {0}. Quý khách là một trong những khách quen của chúng tôi, và chúng tôi rất mong sớm được đón quý khách trở lại."
 "Hello {0},","Xin chào {0},"
 You get this because you agreed to hear from {0}. Reply to this email to stop.,Quý khách nhận được thư này vì đã đồng ý nhận tin từ {0}. Trả lời thư này để ngừng nhận.
+Agreed day-use prices are not switched on for this property.,Chỗ nghỉ này chưa bật giá thỏa thuận cho lưu trú trong ngày.
+You need the right to set room prices to agree a day-use price.,Bạn cần quyền đặt giá phòng để thỏa thuận giá sử dụng trong ngày.
+The agreed price must be a number greater than zero.,Giá thỏa thuận phải là số lớn hơn 0.
+The agreed price is above the highest price Kamra accepts.,Giá thỏa thuận cao hơn mức giá tối đa mà Kamra chấp nhận.
+An agreed price applies to a day-use stay only.,Giá thỏa thuận chỉ áp dụng cho lượt lưu trú trong ngày.
+The voucher gives no discount while an agreed price applies.,Phiếu giảm giá không được áp dụng khi đang dùng giá thỏa thuận.

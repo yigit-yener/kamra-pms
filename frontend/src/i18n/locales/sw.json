@@ -7956,5 +7956,7 @@
   "{entered} of {total} guests entered": "Wageni {entered} kati ya {total} wamejazwa",
   "Add everyone else in your room. Each person needs their name, gender, date of birth, nationality and address.": "Ongeza kila mtu mwingine katika chumba chako. Kila mtu anahitaji jina, jinsia, tarehe ya kuzaliwa, uraia na anwani.",
   "Still needed: {fields}": "Bado inahitajika: {fields}",
-  "New total {to}, was {from}": "Jumla mpya {to}, ilikuwa {from}"
+  "New total {to}, was {from}": "Jumla mpya {to}, ilikuwa {from}",
+  "Agree day-use prices": "Kubaliana bei za matumizi ya mchana",
+  "Off: day-use stays are priced as usual. On: staff who may set room prices can enter an agreed price for the time slot. Meals, fees and tax are added to it.": "Imezimwa: ukaaji wa mchana unatozwa kama kawaida. Imewashwa: wafanyakazi wanaoruhusiwa kuweka bei za vyumba wanaweza kuingiza bei iliyokubaliwa kwa muda uliopangwa. Chakula, ada na kodi huongezwa juu yake."
 }

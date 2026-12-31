@@ -10,7 +10,7 @@ no LLM ever computes money. Resolution order per night:
 import functools
 import re
 import unicodedata
-from decimal import Decimal
+from decimal import ROUND_HALF_UP, Decimal
 
 import frappe
 from frappe import _
@@ -1578,8 +1578,15 @@ def quote(
 	booking_window: bool = True,
 	override_package: bool = False,
 	extra_on_top: bool = False,
+	day_use_price=None,
 ) -> dict:
-	"""`extra_on_top`: a typed night price or an agreed rate is the room's own,
+	"""`day_use_price`: an agreed price for a day-use stay's time slot, read
+	like the rate card (with or without tax, as the property shows prices). It
+	replaces the calculated slot price, which is returned beside it, and no
+	discount applies. The caller checks who may agree one
+	(kamra.day_use.assert_may_agree_price).
+
+	`extra_on_top`: a typed night price or an agreed rate is the room's own,
 	and the guests above the base occupancy pay the rate card's extra adult /
 	child price on top. Without it (bookings made before) it covers the party.
 
@@ -1603,6 +1610,12 @@ def quote(
 	day_use = nights == 0
 	if nights < 0:
 		frappe.throw("Check-out cannot be before check-in.")
+	agreed_slot = None
+	if day_use_price is not None:
+		if not day_use:
+			frappe.throw(_("An agreed price applies to a day-use stay only."))
+		from kamra.day_use import parse_agreed_price
+		agreed_slot = parse_agreed_price(day_use_price, property)
 	# the desk, the booking engine and agents all quote here; the channel
 	# sync and stays already on the books pass False
 	if check_restrictions:
@@ -1893,6 +1906,27 @@ def quote(
 			los_saved *= room_total / old_room_total
 			window_saved *= room_total / old_room_total
 
+	calculated_slot = None
+	if agreed_slot is not None:
+		# everything above is the calculated price; the agreed one now replaces
+		# the slot, with its own tax slab
+		calculated_slot = room_displayed_rate(property, room_total, nightly[0]["gst_rate"]).quantize(
+			Decimal(1).scaleb(-digits), rounding=ROUND_HALF_UP)
+		rate, gst = room_net_rate(property, rt, agreed_slot, night_over_cap,
+				bed_holds_levy=bed_levy, nights=nights)
+		nightly[0] = {
+			"date": str(check_in_date), "rate": float(rate), "gst_rate": float(gst),
+			"demand_premium_pct": 0, "occupancy": occ_cache.get(str(check_in_date), 0),
+		}
+		room_total = rate
+		room_tax = rate * gst / Decimal(100)
+		if night_over_cap:
+			over_cap = extra_net(property, night_over_cap, gst, reading)
+			over_cap_tax = over_cap * gst / Decimal(100)
+		# no package or discount took part in the agreed price
+		pkg = None
+		los_saved = window_saved = los_floor = Decimal(0)
+
 	from kamra.folio import _fnb_gst
 	FNB_GST = _fnb_gst(property)
 
@@ -1924,6 +1958,8 @@ def quote(
 		# ponytail: the floor guard covers long-stay stays only; a voucher
 		# or rate plan alone keeps its old behaviour
 		discount = min(discount, max(Decimal(0), subtotal - los_floor))
+		if agreed_slot is not None:
+			discount = Decimal(0)
 
 	taxable = subtotal - discount
 	# discount reduces tax proportionally across the blended rate
@@ -2181,7 +2217,14 @@ def quote(
 			property, room_type, rate_plan, check_in_date, check_out_date)
 			if check_restrictions else None,
 	}
-	if day_use_meta:
+	if agreed_slot is not None:
+		out["day_use_price"] = float(agreed_slot)
+		out["day_use_calculated_price"] = float(calculated_slot)
+		out["voucher_not_applied"] = bool(voucher_name)
+		if voucher_name:
+			out["message"] = _("The voucher gives no discount while an agreed price applies.")
+	# hours x rate does not describe an agreed price
+	if day_use_meta and agreed_slot is None:
 		out["day_use_billing"] = {
 			"billing_basis": day_use_meta["billing_basis"],
 			"units": day_use_meta["units"],

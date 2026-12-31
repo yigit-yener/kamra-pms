@@ -123,3 +123,9 @@ Room {0} is not in this hotel.,ห้อง {0} ไม่อยู่ในโ�
 A ticket can only be linked to one in the same hotel.,ทิกเก็ตเชื่อมโยงได้เฉพาะกับทิกเก็ตในโรงแรมเดียวกัน
 This hotel does not sell day-use stays. Book at least one night.,โรงแรมนี้ไม่ขายการเข้าพักแบบรายวัน (day-use) จองอย่างน้อยหนึ่งคืน
 Menu prices cannot include tax or the levy while this property's e-invoicing is on: the e-invoice adds the tax on top of each line.,ราคาเมนูรวมภาษีหรือค่าธรรมเนียมไม่ได้ขณะที่เปิดใช้ e-invoice ของที่พักนี้: e-invoice จะบวกภาษีเพิ่มในแต่ละรายการ
+Agreed day-use prices are not switched on for this property.,ที่พักนี้ยังไม่ได้เปิดใช้ราคาใช้ห้องระหว่างวันแบบตกลงกัน
+You need the right to set room prices to agree a day-use price.,คุณต้องมีสิทธิ์กำหนดราคาห้องจึงจะตกลงราคาใช้ห้องระหว่างวันได้
+The agreed price must be a number greater than zero.,ราคาที่ตกลงต้องเป็นตัวเลขที่มากกว่าศูนย์
+The agreed price is above the highest price Kamra accepts.,ราคาที่ตกลงสูงกว่าราคาสูงสุดที่ Kamra ยอมรับ
+An agreed price applies to a day-use stay only.,ราคาที่ตกลงใช้ได้กับการเข้าพักระหว่างวันเท่านั้น
+The voucher gives no discount while an agreed price applies.,คูปองไม่ให้ส่วนลดขณะที่ใช้ราคาที่ตกลงกัน
